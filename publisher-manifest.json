@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "063bd6bc22fa39d9f7071701",
+  "owner": "bjdqkn",
+  "repo": "page-52ba2fb0576551426dc9c6ee",
+  "title": "BSTE",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "52ba2fb0576551426dc9c6ee",
+      "a": "BSTE",
+      "b": "机场官网线路发布页",
+      "entity": "BSTE",
+      "brand": "BSTE",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ed8198da850a1d82f525b03646bb68d286fca67bcce902512e95f774634282f8",
+      "content": {
+        "primary_entity": "BSTE",
+        "keyword1": "BSTE",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，为跨境访问、流媒体解锁与远程协作提供稳定的网络加速方案。基础版月付 ¥15，每月 100GB 流量，适合个人轻量使用；旗舰版月付 ¥35，每月 300GB 流量，支持 5 台设备同时在线，并针对游戏与高清视频优化线路；团队版月付 ¥85，每月 1000GB 流量，可供 20 台设备接入，附带企业路由定制与专属客服支持。选择套餐时先明确设备数量和月均流量，再决定月付或年付。年付方案分别按 ¥150、¥350、¥850 计算，可节省约两个月费用。客户端支持 Clash、Shadowrocket、v2rayN 等主流工具，按设备类型选择对应版本即可。",
+          "AI_HERO_SUBTITLE": "多设备跨境加速，旗舰版专线优选",
+          "AI_HERO_INTRO": "BSTE 提供按月或按年订阅的海外加速服务，三档套餐覆盖个人到团队场景。基础版满足轻量浏览，旗舰版强化流媒体与游戏线路，团队版面向多设备并发与定制路由。",
+          "AI_VISUAL_TITLE": "BSTE 多设备加速套餐",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，IPLC 优化",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，20 台设备",
+          "AI_FEATURES_TITLE": "套餐与设备匹配",
+          "AI_FEATURES_INTRO": "按设备数量与流量需求选择套餐，再确定订阅周期。",
+          "AI_FEATURE_TITLE_1": "先看设备上限",
+          "AI_FEATURE_TEXT_1": "基础版 3 台、旗舰版 5 台、团队版 20 台，按日常使用设备数选择。",
+          "AI_FEATURE_TITLE_2": "再看流量档位",
+          "AI_FEATURE_TEXT_2": "100GB、300GB 与 1000GB 三档月流量，流媒体与游戏选旗舰版以上。",
+          "AI_FEATURE_TITLE_3": "周期决定成本",
+          "AI_FEATURE_TEXT_3": "年付省约两个月费用，长期使用建议直接选择按年订阅。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "Windows 可用 Clash Verge 或 v2rayN，macOS 可用 ClashX 或 Surge，iOS 可用 Shadowrocket 或 Stash，Android 可用 Clash Meta 或 Surfboard。购买后按各客户端文档导入订阅链接即可使用。",
+          "AI_PLANS_TITLE": "套餐对比要点",
+          "AI_PLANS_INTRO": "基础版适合单人轻量浏览，旗舰版适合流媒体与游戏用户，团队版适合多设备协作场景。价格分别为 ¥15/月、¥35/月与 ¥85/月，年付对应 ¥150、¥350、¥850。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "先确定套餐，再核对设备适配，最后按客户端指引完成订阅配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与月均流量，在基础版、旗舰版和团队版之间做出选择。",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TEXT_2": "确认常用设备的客户端支持情况，如 Windows 的 Clash Verge、iOS 的 Shadowrocket。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "购买后获取订阅链接，按对应客户端文档完成导入与节点选择。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版有什么区别？",
+          "AI_FAQ_ANSWER_1": "基础版 100GB 流量、3 台设备，适合日常浏览；旗舰版 300GB 流量、5 台设备，并针对 IPLC 专线和流媒体解锁优化，适合游戏与高清视频用户。",
+          "AI_FAQ_QUESTION_2": "支持哪些客户端？",
+          "AI_FAQ_ANSWER_2": "Windows 可用 Clash Verge、v2rayN，macOS 可用 ClashX、Surge，iOS 可用 Shadowrocket、Stash，Android 可用 Clash Meta、Surfboard。具体以各客户端文档为准。",
+          "AI_FAQ_QUESTION_3": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_3": "基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，相较按月支付约节省两个月费用。",
+          "AI_FAQ_QUESTION_4": "可以同时用几台设备？",
+          "AI_FAQ_ANSWER_4": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。超出设备数会导致连接失败，建议按实际需求选择档位。",
+          "AI_FAQ_QUESTION_5": "订阅链接如何导入客户端？",
+          "AI_FAQ_ANSWER_5": "购买后在账户页获取订阅链接，打开客户端选择从 URL 或剪贴板导入，刷新节点列表即可连接。不同客户端操作略有差异，参考其文档即可完成。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更稳",
+          "AI_CLOSING_TEXT": "根据设备数与流量需求选定套餐，按客户端文档完成订阅配置即可开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qstwfk.cn",
+    "host": "qstwfk.cn"
+  },
+  "file_hashes": {
+    "index.html": "2dc24bd2392693bd69be25d45d28fc11d14363b9d4d5b3d688921a0a11fe7db2",
+    "sitemap.xml": "f48289032a677885ce611cc00034a3d6a729eb54c42fd8e243c5a9108095053d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6aea2f3105d07f30ed9ee34872875acf81974bef1fb37b31dff3abc722c4a703",
+    "robots.txt": "f22448dda70d1d77708786e77a5bdf7b5bdaf6095550e87a1851b5b0232a1579",
+    "c160d932a8a1635420e6080495fb5aa9.txt": "fb621db96cb67d3216d02c4ca262ca8d6fd3eb187d77104388742e6be12e25a2"
+  },
+  "revision": "0ffad1bfb83dba58f2f2e3b529b0fe7624b0822173959fc70b979a721eef07aa"
+}
